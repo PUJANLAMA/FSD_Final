@@ -83,7 +83,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['submit'])) {
         <div class="form-group">
             <label for="location">Location *</label>
             <input type="text" id="location" name="location" required 
-                   placeholder="e.g., Delhi, Mumbai">
+                   placeholder="e.g., Lalitpur, Kathmandu">
         </div>
 
         <div class="form-group">

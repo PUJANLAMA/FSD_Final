@@ -5,9 +5,9 @@ if (session_status() === PHP_SESSION_NONE) {
 }
 
 $host = "localhost";
-$dbname = "real_estate";
-$username = "root";
-$password = "";
+$dbname = "np03cs4a240073";
+$username = "np03cs4a240073";
+$password = "n8RyZZzfg1";
 
 try {
     $pdo = new PDO(
